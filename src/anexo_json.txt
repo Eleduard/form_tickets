@@ -1,0 +1,25 @@
+{
+    "receipt_id": string,
+    "comercio_nombre": string,
+    "fecha": string | null,
+    "hora": string | null,
+    "medio_pago": string | null,
+    "subtotal_sin_descuentos": string,
+    "descuento_ticket": {
+        "tipo": string | null,
+        "monto": string
+    },
+    "total_ticket": string,
+    "items": [
+        {
+        "item_nro": number,
+        "producto": string,
+        "cantidad": number,
+        "precio_unitario": string,
+        "importe_bruto": string,
+        "descuento_item_tipo": string | null,
+        "descuento_item_monto": string,
+        "importe_neto": string
+        }
+    ]
+    }
